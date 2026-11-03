@@ -1,0 +1,8 @@
+*
+!/.gitignore
+!/.gitattributes
+!/build.json
+!/plugin-source/
+!/plugin-source/**
+!/Random\ Valuables\ Redux\ -\ BeantownInteriors\ Disable\ Mags.manifest.json
+/BeantownMags_SWAP.ini
