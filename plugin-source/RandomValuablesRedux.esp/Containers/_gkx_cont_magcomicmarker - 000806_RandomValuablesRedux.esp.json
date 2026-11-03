@@ -1,0 +1,37 @@
+{
+  "FormKey": "000806:RandomValuablesRedux.esp",
+  "VersionControl": 11824,
+  "EditorID": "_gkx_cont_magcomicmarker",
+  "VirtualMachineAdapter": {
+    "Scripts": [
+      {
+        "Name": "_gkx_magreplace",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "magsAlt",
+            "Object": "0000C9:RandomValuablesRedux.esp"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "numEmpty",
+            "Object": "000801:RandomValuablesRedux.esp"
+          },
+          {
+            "MutagenObjectType": "ScriptBoolProperty",
+            "Name": "Done"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "Mags",
+            "Object": "0000C2:RandomValuablesRedux.esp"
+          }
+        ]
+      }
+    ]
+  },
+  "Model": {
+    "File": "Markers\\EditorMarkers\\ContainerMarker.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  }
+}

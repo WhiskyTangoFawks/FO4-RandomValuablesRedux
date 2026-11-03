@@ -1,0 +1,18 @@
+{
+  "FormKey": "0000C1:RandomValuablesRedux.esp",
+  "EditorID": "ComicBurnt01_replaced",
+  "ObjectBounds": {
+    "First": "-13, -9, 0",
+    "Second": "13, 9, 1"
+  },
+  "PreviewTransform": "1CF024:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Burnt Manta-Man Comic"
+  },
+  "Model": {
+    "File": "Props\\ComicBurnt01.nif",
+    "Data": "0x04000000030000000000000001000000010000004527BAEA64647300B7D70CE19C4BBC8964647300B7D70CE182A2696964647300B7D70CE189160BD06267736DAEEF2E19"
+  },
+  "Value": 1
+}

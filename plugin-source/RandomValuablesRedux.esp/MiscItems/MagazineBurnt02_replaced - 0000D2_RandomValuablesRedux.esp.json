@@ -1,0 +1,18 @@
+{
+  "FormKey": "0000D2:RandomValuablesRedux.esp",
+  "EditorID": "MagazineBurnt02_replaced",
+  "ObjectBounds": {
+    "First": "-13, -9, 0",
+    "Second": "13, 9, 1"
+  },
+  "PreviewTransform": "1CF024:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Burnt Lifestyle Magazine"
+  },
+  "Model": {
+    "File": "Props\\MagazineBurnt02.nif",
+    "Data": "0x0400000003000000000000000100000001000000D190A7AE64647300B7D70CE108FCA1CD64647300B7D70CE11615742D64647300B7D70CE11F0BDA266267736DAEEF2E19"
+  },
+  "Value": 1
+}

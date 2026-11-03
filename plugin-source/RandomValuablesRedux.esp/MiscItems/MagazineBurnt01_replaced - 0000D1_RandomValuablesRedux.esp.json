@@ -1,0 +1,18 @@
+{
+  "FormKey": "0000D1:RandomValuablesRedux.esp",
+  "EditorID": "MagazineBurnt01_replaced",
+  "ObjectBounds": {
+    "First": "-11, -9, 0",
+    "Second": "13, 10, 1"
+  },
+  "PreviewTransform": "1CF024:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Burnt Trade Magazine"
+  },
+  "Model": {
+    "File": "Props\\MagazineBurnt01.nif",
+    "Data": "0x0400000003000000000000000100000001000000D190A7AE64647300B7D70CE108FCA1CD64647300B7D70CE11615742D64647300B7D70CE11F0BDA266267736DAEEF2E19"
+  },
+  "Value": 1
+}

@@ -1,0 +1,108 @@
+{
+  "FormKey": "045610:Fallout4.esm",
+  "VersionControl": 11824,
+  "EditorID": "HubrisComicsLocation",
+  "LocationRefTypeReferencesStatic": [
+    {
+      "LocationRefType": "1E819A:Fallout4.esm",
+      "Ref": "2115A0:Fallout4.esm",
+      "Location": "04542D:Fallout4.esm",
+      "Grid": "32767, 32767"
+    },
+    {
+      "LocationRefType": "01F40F:Fallout4.esm",
+      "Ref": "06690A:Fallout4.esm",
+      "Location": "04542D:Fallout4.esm",
+      "Grid": "32767, 32767"
+    },
+    {
+      "LocationRefType": "01F40D:Fallout4.esm",
+      "Ref": "06690B:Fallout4.esm",
+      "Location": "04542D:Fallout4.esm",
+      "Grid": "32767, 32767"
+    },
+    {
+      "LocationRefType": "003956:Fallout4.esm",
+      "Ref": "08C33A:Fallout4.esm",
+      "Location": "04542D:Fallout4.esm",
+      "Grid": "32767, 32767"
+    },
+    {
+      "LocationRefType": "02FD6F:Fallout4.esm",
+      "Ref": "019FBE:Fallout4.esm",
+      "Location": "04542D:Fallout4.esm",
+      "Grid": "32767, 32767"
+    },
+    {
+      "LocationRefType": "03F1E5:Fallout4.esm",
+      "Ref": "08C33B:Fallout4.esm",
+      "Location": "04542D:Fallout4.esm",
+      "Grid": "32767, 32767"
+    },
+    {
+      "LocationRefType": "02271F:Fallout4.esm",
+      "Ref": "0A21F1:Fallout4.esm",
+      "Location": "00003C:Fallout4.esm",
+      "Grid": "1, -5"
+    },
+    {
+      "LocationRefType": "02271F:Fallout4.esm",
+      "Ref": "066905:Fallout4.esm",
+      "Location": "00003C:Fallout4.esm",
+      "Grid": "1, -5"
+    },
+    {
+      "LocationRefType": "038C13:Fallout4.esm",
+      "Ref": "066908:Fallout4.esm",
+      "Location": "00003C:Fallout4.esm",
+      "Grid": "1, -5"
+    },
+    {
+      "LocationRefType": "039433:Fallout4.esm",
+      "Ref": "066909:Fallout4.esm",
+      "Location": "00003C:Fallout4.esm",
+      "Grid": "1, -5"
+    },
+    {
+      "LocationRefType": "02271F:Fallout4.esm",
+      "Ref": "0BA770:Fallout4.esm",
+      "Location": "00003C:Fallout4.esm",
+      "Grid": "1, -5"
+    }
+  ],
+  "WorldspaceCellsStatic": [
+    {
+      "Location": "00003C:Fallout4.esm",
+      "Coordinates": [
+        "1, -5"
+      ]
+    }
+  ],
+  "EnableParentReferencesStatic": [
+    {
+      "Actor": "0A21F1:Fallout4.esm",
+      "Ref": "1C26C2:Fallout4.esm",
+      "Grid": "16454, -25856"
+    },
+    {
+      "Actor": "0BA770:Fallout4.esm",
+      "Ref": "0639D5:Fallout4.esm",
+      "Grid": "16454, -25856"
+    }
+  ],
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Hubris Comics"
+  },
+  "Keywords": [
+    "0254BC:Fallout4.esm",
+    "0581DE:Fallout4.esm",
+    "064EDE:Fallout4.esm",
+    "154AD4:Fallout4.esm",
+    "0000CE:RandomValuablesRedux.esp"
+  ],
+  "ParentLocation": "002CF0:Fallout4.esm",
+  "WorldLocationMarkerRef": "066905:Fallout4.esm",
+  "WorldLocationRadius": 0.0,
+  "ActorFadeMult": 1.0
+}

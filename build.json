@@ -1,0 +1,4 @@
+{"version":1,"steps":[
+{"copy":["RandomValuables_SWAP.ini","SCRIPTS"]},
+{"compile":["RandomValuablesRedux.esp"]}
+]}

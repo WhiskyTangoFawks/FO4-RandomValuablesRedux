@@ -1,0 +1,36 @@
+{
+  "FormKey": "0000C0:RandomValuablesRedux.esp",
+  "EditorID": "_gkx_cont_bobbleheadmarker",
+  "VirtualMachineAdapter": {
+    "Scripts": [
+      {
+        "Name": "_gkx_magreplace",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptBoolProperty",
+            "Name": "Done"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "Mags",
+            "Object": "0000C8:RandomValuablesRedux.esp"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "magsAlt",
+            "Object": "0000CD:RandomValuablesRedux.esp"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "numEmpty",
+            "Object": "000805:RandomValuablesRedux.esp"
+          }
+        ]
+      }
+    ]
+  },
+  "Model": {
+    "File": "Markers\\EditorMarkers\\ContainerMarker.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  }
+}

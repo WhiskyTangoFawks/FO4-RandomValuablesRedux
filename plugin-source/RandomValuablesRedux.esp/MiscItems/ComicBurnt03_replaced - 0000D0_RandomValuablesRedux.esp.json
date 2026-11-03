@@ -1,0 +1,18 @@
+{
+  "FormKey": "0000D0:RandomValuablesRedux.esp",
+  "EditorID": "ComicBurnt03_replaced",
+  "ObjectBounds": {
+    "First": "-12, -8, 0",
+    "Second": "12, 11, 1"
+  },
+  "PreviewTransform": "1CF024:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Burnt Unstoppables Comic"
+  },
+  "Model": {
+    "File": "Props\\ComicBurnt03.nif",
+    "Data": "0x04000000030000000000000001000000010000004527BAEA64647300B7D70CE19C4BBC8964647300B7D70CE182A2696964647300B7D70CE189160BD06267736DAEEF2E19"
+  },
+  "Value": 1
+}

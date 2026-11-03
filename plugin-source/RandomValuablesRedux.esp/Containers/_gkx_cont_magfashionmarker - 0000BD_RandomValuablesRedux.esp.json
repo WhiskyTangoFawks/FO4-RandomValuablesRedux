@@ -1,0 +1,36 @@
+{
+  "FormKey": "0000BD:RandomValuablesRedux.esp",
+  "EditorID": "_gkx_cont_magfashionmarker",
+  "VirtualMachineAdapter": {
+    "Scripts": [
+      {
+        "Name": "_gkx_magreplace",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptBoolProperty",
+            "Name": "Done"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "Mags",
+            "Object": "0000C5:RandomValuablesRedux.esp"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "magsAlt",
+            "Object": "0000CB:RandomValuablesRedux.esp"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "numEmpty",
+            "Object": "000803:RandomValuablesRedux.esp"
+          }
+        ]
+      }
+    ]
+  },
+  "Model": {
+    "File": "Markers\\EditorMarkers\\ContainerMarker.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  }
+}

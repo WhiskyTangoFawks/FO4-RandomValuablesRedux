@@ -1,0 +1,1020 @@
+{
+  "FormKey": "0A603B:Fallout4.esm",
+  "IsCompressed": true,
+  "MajorRecordFlagsRaw": 262144,
+  "VersionControl": 9339,
+  "EditorID": "CambridgeEastCITRaiderCamp01",
+  "Version2": 12,
+  "Fallout4MajorRecordFlags": [
+    "Compressed"
+  ],
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Office Building"
+  },
+  "Flags": [
+    "IsInteriorCell"
+  ],
+  "PreVisFilesTimestamp": 7972,
+  "PreCombinedFilesTimestamp": 7972,
+  "Lighting": {
+    "AmbientColor": "#00282417",
+    "DirectionalColor": "#003F4749",
+    "FogNearColor": "#004B6361",
+    "FogFar": 3000.0,
+    "FogPower": 0.7,
+    "AmbientColors": {
+      "DirectionalXPlus": "#002C2418",
+      "DirectionalXMinus": "#00232415",
+      "DirectionalYPlus": "#00282517",
+      "DirectionalYMinus": "#00282217",
+      "DirectionalZPlus": "#0013110A",
+      "DirectionalZMinus": "#003C3623",
+      "Specular": "#00000000"
+    },
+    "FogFarColor": "#00635F4B",
+    "FogMax": 0.7,
+    "LightFadeBegin": 2.868E-42,
+    "Inherits": [
+      "AmbientColor",
+      "DirectionalColor",
+      "FogColor",
+      "FogNear",
+      "FogFar",
+      "DirectionalRotation",
+      "DirectionalFade",
+      "ClipDistance",
+      "FogPower",
+      "FogMax",
+      "LightFadeDistances"
+    ],
+    "NearHeightRange": 10000.0,
+    "ForColorHighNear": "#004B6361",
+    "ForColorHighFar": "#00635F4B",
+    "HighDensityScale": 1.0,
+    "FogNearScale": 1.0,
+    "FogFarScale": 1.0,
+    "FogHighNearScale": 1.0,
+    "FogHighFarScale": 1.0,
+    "FarHeightRange": 10000.0
+  },
+  "LightingTemplate": "21C01B:Fallout4.esm",
+  "WaterHeight": 0.0,
+  "Location": "19D3F6:Fallout4.esm",
+  "AcousticSpace": "1B8DC1:Fallout4.esm",
+  "EncounterZone": "19D3F7:Fallout4.esm",
+  "Music": "02D4C2:Fallout4.esm",
+  "ImageSpace": "17161E:Fallout4.esm",
+  "PhysicsReferences": [
+    "21C06D:Fallout4.esm",
+    "1BB029:Fallout4.esm",
+    "21C06E:Fallout4.esm"
+  ],
+  "CombinedMeshes": [
+    15639825,
+    28664469,
+    47425223,
+    89047325,
+    110674822,
+    125027019,
+    224954193,
+    257262727,
+    285533747,
+    322561509,
+    421699711,
+    455058345,
+    478332019,
+    493471038,
+    495644356,
+    515884965,
+    551371555,
+    703803352,
+    1018241601,
+    2163123473,
+    2194908871,
+    2258158470,
+    2272510667,
+    2404746375,
+    2569183359,
+    2602541993,
+    2625815667,
+    2640954686,
+    2698855203,
+    3165725249
+  ],
+  "CombinedMeshReferences": [
+    {
+      "Reference": "1BB009:Fallout4.esm",
+      "CombinedMesh": 125027019
+    },
+    {
+      "Reference": "1BB062:Fallout4.esm",
+      "CombinedMesh": 2404746375
+    },
+    {
+      "Reference": "1BB0A2:Fallout4.esm",
+      "CombinedMesh": 2163123473
+    },
+    {
+      "Reference": "1BB0C9:Fallout4.esm",
+      "CombinedMesh": 110674822
+    },
+    {
+      "Reference": "20CFAD:Fallout4.esm",
+      "CombinedMesh": 478332019
+    },
+    {
+      "Reference": "2263C4:Fallout4.esm",
+      "CombinedMesh": 257262727
+    },
+    {
+      "Reference": "1BB08C:Fallout4.esm",
+      "CombinedMesh": 47425223
+    },
+    {
+      "Reference": "1BAFB4:Fallout4.esm",
+      "CombinedMesh": 15639825
+    },
+    {
+      "Reference": "1BB027:Fallout4.esm",
+      "CombinedMesh": 515884965
+    },
+    {
+      "Reference": "20CFB4:Fallout4.esm",
+      "CombinedMesh": 478332019
+    },
+    {
+      "Reference": "1BB010:Fallout4.esm",
+      "CombinedMesh": 257262727
+    },
+    {
+      "Reference": "1BB07B:Fallout4.esm",
+      "CombinedMesh": 2163123473
+    },
+    {
+      "Reference": "1BB03E:Fallout4.esm",
+      "CombinedMesh": 47425223
+    },
+    {
+      "Reference": "1BB095:Fallout4.esm",
+      "CombinedMesh": 455058345
+    },
+    {
+      "Reference": "20CFB1:Fallout4.esm",
+      "CombinedMesh": 125027019
+    },
+    {
+      "Reference": "1BB0D5:Fallout4.esm",
+      "CombinedMesh": 478332019
+    },
+    {
+      "Reference": "1BB07E:Fallout4.esm",
+      "CombinedMesh": 15639825
+    },
+    {
+      "Reference": "1BB015:Fallout4.esm",
+      "CombinedMesh": 125027019
+    },
+    {
+      "Reference": "1BB03B:Fallout4.esm",
+      "CombinedMesh": 515884965
+    },
+    {
+      "Reference": "1F4A5B:Fallout4.esm",
+      "CombinedMesh": 285533747
+    },
+    {
+      "Reference": "1BB090:Fallout4.esm",
+      "CombinedMesh": 455058345
+    },
+    {
+      "Reference": "1BB067:Fallout4.esm",
+      "CombinedMesh": 2194908871
+    },
+    {
+      "Reference": "1BB00C:Fallout4.esm",
+      "CombinedMesh": 89047325
+    },
+    {
+      "Reference": "1BB0CC:Fallout4.esm",
+      "CombinedMesh": 110674822
+    },
+    {
+      "Reference": "1BAF9F:Fallout4.esm",
+      "CombinedMesh": 455058345
+    },
+    {
+      "Reference": "1BB0A7:Fallout4.esm",
+      "CombinedMesh": 2163123473
+    },
+    {
+      "Reference": "1BAFB1:Fallout4.esm",
+      "CombinedMesh": 455058345
+    },
+    {
+      "Reference": "1BB0E2:Fallout4.esm",
+      "CombinedMesh": 515884965
+    },
+    {
+      "Reference": "1BB089:Fallout4.esm",
+      "CombinedMesh": 2569183359
+    },
+    {
+      "Reference": "1BB022:Fallout4.esm",
+      "CombinedMesh": 478332019
+    },
+    {
+      "Reference": "0A74BD:Fallout4.esm",
+      "CombinedMesh": 495644356
+    },
+    {
+      "Reference": "1BB01F:Fallout4.esm",
+      "CombinedMesh": 551371555
+    },
+    {
+      "Reference": "20CFBB:Fallout4.esm",
+      "CombinedMesh": 2163123473
+    },
+    {
+      "Reference": "1BB0DF:Fallout4.esm",
+      "CombinedMesh": 2625815667
+    },
+    {
+      "Reference": "1BAFA2:Fallout4.esm",
+      "CombinedMesh": 455058345
+    },
+    {
+      "Reference": "1BB09A:Fallout4.esm",
+      "CombinedMesh": 421699711
+    },
+    {
+      "Reference": "1BB031:Fallout4.esm",
+      "CombinedMesh": 478332019
+    },
+    {
+      "Reference": "1BB0AD:Fallout4.esm",
+      "CombinedMesh": 3165725249
+    },
+    {
+      "Reference": "1BAFFE:Fallout4.esm",
+      "CombinedMesh": 515884965
+    },
+    {
+      "Reference": "1BB006:Fallout4.esm",
+      "CombinedMesh": 515884965
+    },
+    {
+      "Reference": "1BB028:Fallout4.esm",
+      "CombinedMesh": 515884965
+    },
+    {
+      "Reference": "1BB083:Fallout4.esm",
+      "CombinedMesh": 2602541993
+    },
+    {
+      "Reference": "1BAFFB:Fallout4.esm",
+      "CombinedMesh": 478332019
+    },
+    {
+      "Reference": "1BB003:Fallout4.esm",
+      "CombinedMesh": 110674822
+    },
+    {
+      "Reference": "1BB068:Fallout4.esm",
+      "CombinedMesh": 2194908871
+    },
+    {
+      "Reference": "1BB02D:Fallout4.esm",
+      "CombinedMesh": 478332019
+    },
+    {
+      "Reference": "1BB046:Fallout4.esm",
+      "CombinedMesh": 1018241601
+    },
+    {
+      "Reference": "1BB086:Fallout4.esm",
+      "CombinedMesh": 2602541993
+    },
+    {
+      "Reference": "1BB01A:Fallout4.esm",
+      "CombinedMesh": 455058345
+    },
+    {
+      "Reference": "1BB0DA:Fallout4.esm",
+      "CombinedMesh": 2640954686
+    },
+    {
+      "Reference": "1BB09F:Fallout4.esm",
+      "CombinedMesh": 2163123473
+    },
+    {
+      "Reference": "1BBFD4:Fallout4.esm",
+      "CombinedMesh": 478332019
+    },
+    {
+      "Reference": "1BB034:Fallout4.esm",
+      "CombinedMesh": 110674822
+    },
+    {
+      "Reference": "1BB05F:Fallout4.esm",
+      "CombinedMesh": 2640954686
+    },
+    {
+      "Reference": "1BB08E:Fallout4.esm",
+      "CombinedMesh": 15639825
+    },
+    {
+      "Reference": "2263C6:Fallout4.esm",
+      "CombinedMesh": 322561509
+    },
+    {
+      "Reference": "1BB025:Fallout4.esm",
+      "CombinedMesh": 125027019
+    },
+    {
+      "Reference": "1BB060:Fallout4.esm",
+      "CombinedMesh": 2272510667
+    },
+    {
+      "Reference": "1BB00B:Fallout4.esm",
+      "CombinedMesh": 493471038
+    },
+    {
+      "Reference": "20CFAF:Fallout4.esm",
+      "CombinedMesh": 110674822
+    },
+    {
+      "Reference": "1BB0CB:Fallout4.esm",
+      "CombinedMesh": 125027019
+    },
+    {
+      "Reference": "1BB0A0:Fallout4.esm",
+      "CombinedMesh": 15639825
+    },
+    {
+      "Reference": "1F4A5C:Fallout4.esm",
+      "CombinedMesh": 257262727
+    },
+    {
+      "Reference": "1BB03C:Fallout4.esm",
+      "CombinedMesh": 15639825
+    },
+    {
+      "Reference": "1BB097:Fallout4.esm",
+      "CombinedMesh": 455058345
+    },
+    {
+      "Reference": "1BB0D2:Fallout4.esm",
+      "CombinedMesh": 515884965
+    },
+    {
+      "Reference": "20CFB6:Fallout4.esm",
+      "CombinedMesh": 125027019
+    },
+    {
+      "Reference": "1F4A72:Fallout4.esm",
+      "CombinedMesh": 1018241601
+    },
+    {
+      "Reference": "1F4A59:Fallout4.esm",
+      "CombinedMesh": 322561509
+    },
+    {
+      "Reference": "1BB039:Fallout4.esm",
+      "CombinedMesh": 15639825
+    },
+    {
+      "Reference": "1BB092:Fallout4.esm",
+      "CombinedMesh": 455058345
+    },
+    {
+      "Reference": "1BB0D7:Fallout4.esm",
+      "CombinedMesh": 125027019
+    },
+    {
+      "Reference": "20CFB3:Fallout4.esm",
+      "CombinedMesh": 478332019
+    },
+    {
+      "Reference": "1BB017:Fallout4.esm",
+      "CombinedMesh": 515884965
+    },
+    {
+      "Reference": "1BB07C:Fallout4.esm",
+      "CombinedMesh": 455058345
+    },
+    {
+      "Reference": "1BB08B:Fallout4.esm",
+      "CombinedMesh": 47425223
+    },
+    {
+      "Reference": "2263C3:Fallout4.esm",
+      "CombinedMesh": 257262727
+    },
+    {
+      "Reference": "1BB0E0:Fallout4.esm",
+      "CombinedMesh": 493471038
+    },
+    {
+      "Reference": "1BAFB3:Fallout4.esm",
+      "CombinedMesh": 455058345
+    },
+    {
+      "Reference": "1BB020:Fallout4.esm",
+      "CombinedMesh": 125027019
+    },
+    {
+      "Reference": "1BB00E:Fallout4.esm",
+      "CombinedMesh": 125027019
+    },
+    {
+      "Reference": "1BAFF6:Fallout4.esm",
+      "CombinedMesh": 110674822
+    },
+    {
+      "Reference": "20CFAA:Fallout4.esm",
+      "CombinedMesh": 2625815667
+    },
+    {
+      "Reference": "1BB0CE:Fallout4.esm",
+      "CombinedMesh": 2258158470
+    },
+    {
+      "Reference": "1BBFD3:Fallout4.esm",
+      "CombinedMesh": 125027019
+    },
+    {
+      "Reference": "1BB098:Fallout4.esm",
+      "CombinedMesh": 455058345
+    },
+    {
+      "Reference": "1BAFA0:Fallout4.esm",
+      "CombinedMesh": 1018241601
+    },
+    {
+      "Reference": "1BB033:Fallout4.esm",
+      "CombinedMesh": 125027019
+    },
+    {
+      "Reference": "1BB01D:Fallout4.esm",
+      "CombinedMesh": 89047325
+    },
+    {
+      "Reference": "1BB0DD:Fallout4.esm",
+      "CombinedMesh": 2272510667
+    },
+    {
+      "Reference": "20CFB9:Fallout4.esm",
+      "CombinedMesh": 15639825
+    },
+    {
+      "Reference": "1BB02A:Fallout4.esm",
+      "CombinedMesh": 125027019
+    },
+    {
+      "Reference": "1BB041:Fallout4.esm",
+      "CombinedMesh": 257262727
+    },
+    {
+      "Reference": "1BB081:Fallout4.esm",
+      "CombinedMesh": 15639825
+    },
+    {
+      "Reference": "1BAFFC:Fallout4.esm",
+      "CombinedMesh": 478332019
+    },
+    {
+      "Reference": "1BB0AF:Fallout4.esm",
+      "CombinedMesh": 455058345
+    },
+    {
+      "Reference": "1BB004:Fallout4.esm",
+      "CombinedMesh": 478332019
+    },
+    {
+      "Reference": "1BB02F:Fallout4.esm",
+      "CombinedMesh": 257262727
+    },
+    {
+      "Reference": "1BB084:Fallout4.esm",
+      "CombinedMesh": 2602541993
+    },
+    {
+      "Reference": "1BAFF9:Fallout4.esm",
+      "CombinedMesh": 125027019
+    },
+    {
+      "Reference": "1BB0AA:Fallout4.esm",
+      "CombinedMesh": 2602541993
+    },
+    {
+      "Reference": "1BB001:Fallout4.esm",
+      "CombinedMesh": 110674822
+    },
+    {
+      "Reference": "1BB09D:Fallout4.esm",
+      "CombinedMesh": 2194908871
+    },
+    {
+      "Reference": "1BB05D:Fallout4.esm",
+      "CombinedMesh": 2272510667
+    },
+    {
+      "Reference": "1BB036:Fallout4.esm",
+      "CombinedMesh": 125027019
+    },
+    {
+      "Reference": "1BB018:Fallout4.esm",
+      "CombinedMesh": 125027019
+    },
+    {
+      "Reference": "1BB0D8:Fallout4.esm",
+      "CombinedMesh": 478332019
+    },
+    {
+      "Reference": "20CFBC:Fallout4.esm",
+      "CombinedMesh": 2602541993
+    },
+    {
+      "Reference": "1BB002:Fallout4.esm",
+      "CombinedMesh": 110674822
+    },
+    {
+      "Reference": "1BAFFA:Fallout4.esm",
+      "CombinedMesh": 478332019
+    },
+    {
+      "Reference": "1BB087:Fallout4.esm",
+      "CombinedMesh": 15639825
+    },
+    {
+      "Reference": "1BB02C:Fallout4.esm",
+      "CombinedMesh": 515884965
+    },
+    {
+      "Reference": "1BB0DB:Fallout4.esm",
+      "CombinedMesh": 2625815667
+    },
+    {
+      "Reference": "1BB01B:Fallout4.esm",
+      "CombinedMesh": 455058345
+    },
+    {
+      "Reference": "1BB035:Fallout4.esm",
+      "CombinedMesh": 551371555
+    },
+    {
+      "Reference": "1BB05E:Fallout4.esm",
+      "CombinedMesh": 2625815667
+    },
+    {
+      "Reference": "1BB09E:Fallout4.esm",
+      "CombinedMesh": 455058345
+    },
+    {
+      "Reference": "1BB0DE:Fallout4.esm",
+      "CombinedMesh": 2272510667
+    },
+    {
+      "Reference": "20CFBA:Fallout4.esm",
+      "CombinedMesh": 322561509
+    },
+    {
+      "Reference": "1BB01E:Fallout4.esm",
+      "CombinedMesh": 125027019
+    },
+    {
+      "Reference": "1BB05B:Fallout4.esm",
+      "CombinedMesh": 2625815667
+    },
+    {
+      "Reference": "1BB030:Fallout4.esm",
+      "CombinedMesh": 478332019
+    },
+    {
+      "Reference": "1BB09B:Fallout4.esm",
+      "CombinedMesh": 15639825
+    },
+    {
+      "Reference": "1BB007:Fallout4.esm",
+      "CombinedMesh": 515884965
+    },
+    {
+      "Reference": "1BAFFF:Fallout4.esm",
+      "CombinedMesh": 515884965
+    },
+    {
+      "Reference": "1BB0AC:Fallout4.esm",
+      "CombinedMesh": 3165725249
+    },
+    {
+      "Reference": "1BB082:Fallout4.esm",
+      "CombinedMesh": 2163123473
+    },
+    {
+      "Reference": "1BB042:Fallout4.esm",
+      "CombinedMesh": 257262727
+    },
+    {
+      "Reference": "1BB07F:Fallout4.esm",
+      "CombinedMesh": 455058345
+    },
+    {
+      "Reference": "1BB014:Fallout4.esm",
+      "CombinedMesh": 125027019
+    },
+    {
+      "Reference": "1F4A74:Fallout4.esm",
+      "CombinedMesh": 455058345
+    },
+    {
+      "Reference": "1BB0D4:Fallout4.esm",
+      "CombinedMesh": 257262727
+    },
+    {
+      "Reference": "20CFB0:Fallout4.esm",
+      "CombinedMesh": 125027019
+    },
+    {
+      "Reference": "1BB091:Fallout4.esm",
+      "CombinedMesh": 421699711
+    },
+    {
+      "Reference": "1F4A5A:Fallout4.esm",
+      "CombinedMesh": 15639825
+    },
+    {
+      "Reference": "1BB03A:Fallout4.esm",
+      "CombinedMesh": 478332019
+    },
+    {
+      "Reference": "20CFA9:Fallout4.esm",
+      "CombinedMesh": 478332019
+    },
+    {
+      "Reference": "1BB0CD:Fallout4.esm",
+      "CombinedMesh": 110674822
+    },
+    {
+      "Reference": "1BB0A6:Fallout4.esm",
+      "CombinedMesh": 2194908871
+    },
+    {
+      "Reference": "1BB066:Fallout4.esm",
+      "CombinedMesh": 2602541993
+    },
+    {
+      "Reference": "1BB00D:Fallout4.esm",
+      "CombinedMesh": 493471038
+    },
+    {
+      "Reference": "1BB023:Fallout4.esm",
+      "CombinedMesh": 478332019
+    },
+    {
+      "Reference": "1BB0E3:Fallout4.esm",
+      "CombinedMesh": 515884965
+    },
+    {
+      "Reference": "1BAFB0:Fallout4.esm",
+      "CombinedMesh": 455058345
+    },
+    {
+      "Reference": "1BB088:Fallout4.esm",
+      "CombinedMesh": 2569183359
+    },
+    {
+      "Reference": "24853E:Fallout4.esm",
+      "CombinedMesh": 28664469
+    },
+    {
+      "Reference": "1BB0A3:Fallout4.esm",
+      "CombinedMesh": 2163123473
+    },
+    {
+      "Reference": "20CFAC:Fallout4.esm",
+      "CombinedMesh": 478332019
+    },
+    {
+      "Reference": "1BB0C8:Fallout4.esm",
+      "CombinedMesh": 110674822
+    },
+    {
+      "Reference": "1BB008:Fallout4.esm",
+      "CombinedMesh": 125027019
+    },
+    {
+      "Reference": "1BB063:Fallout4.esm",
+      "CombinedMesh": 2404746375
+    },
+    {
+      "Reference": "1BB026:Fallout4.esm",
+      "CombinedMesh": 515884965
+    },
+    {
+      "Reference": "1BB08D:Fallout4.esm",
+      "CombinedMesh": 421699711
+    },
+    {
+      "Reference": "2263C5:Fallout4.esm",
+      "CombinedMesh": 28664469
+    },
+    {
+      "Reference": "1BAFB5:Fallout4.esm",
+      "CombinedMesh": 47425223
+    },
+    {
+      "Reference": "1F4A71:Fallout4.esm",
+      "CombinedMesh": 551371555
+    },
+    {
+      "Reference": "1BB0D1:Fallout4.esm",
+      "CombinedMesh": 89047325
+    },
+    {
+      "Reference": "20CFB5:Fallout4.esm",
+      "CombinedMesh": 515884965
+    },
+    {
+      "Reference": "1BB094:Fallout4.esm",
+      "CombinedMesh": 2569183359
+    },
+    {
+      "Reference": "1BB085:Fallout4.esm",
+      "CombinedMesh": 2602541993
+    },
+    {
+      "Reference": "1BB02E:Fallout4.esm",
+      "CombinedMesh": 478332019
+    },
+    {
+      "Reference": "1BB000:Fallout4.esm",
+      "CombinedMesh": 125027019
+    },
+    {
+      "Reference": "1BB0AB:Fallout4.esm",
+      "CombinedMesh": 2602541993
+    },
+    {
+      "Reference": "1BAFF8:Fallout4.esm",
+      "CombinedMesh": 110674822
+    },
+    {
+      "Reference": "1BB05C:Fallout4.esm",
+      "CombinedMesh": 2272510667
+    },
+    {
+      "Reference": "1BB037:Fallout4.esm",
+      "CombinedMesh": 257262727
+    },
+    {
+      "Reference": "1F4A57:Fallout4.esm",
+      "CombinedMesh": 257262727
+    },
+    {
+      "Reference": "1BB09C:Fallout4.esm",
+      "CombinedMesh": 421699711
+    },
+    {
+      "Reference": "20CFBD:Fallout4.esm",
+      "CombinedMesh": 47425223
+    },
+    {
+      "Reference": "1BB0D9:Fallout4.esm",
+      "CombinedMesh": 2625815667
+    },
+    {
+      "Reference": "1BB019:Fallout4.esm",
+      "CombinedMesh": 125027019
+    },
+    {
+      "Reference": "1BB032:Fallout4.esm",
+      "CombinedMesh": 110674822
+    },
+    {
+      "Reference": "1BB099:Fallout4.esm",
+      "CombinedMesh": 421699711
+    },
+    {
+      "Reference": "1BBFD2:Fallout4.esm",
+      "CombinedMesh": 551371555
+    },
+    {
+      "Reference": "1BAFA1:Fallout4.esm",
+      "CombinedMesh": 1018241601
+    },
+    {
+      "Reference": "20CFB8:Fallout4.esm",
+      "CombinedMesh": 47425223
+    },
+    {
+      "Reference": "1BB0DC:Fallout4.esm",
+      "CombinedMesh": 2625815667
+    },
+    {
+      "Reference": "1BB01C:Fallout4.esm",
+      "CombinedMesh": 493471038
+    },
+    {
+      "Reference": "1BB080:Fallout4.esm",
+      "CombinedMesh": 455058345
+    },
+    {
+      "Reference": "1BB02B:Fallout4.esm",
+      "CombinedMesh": 515884965
+    },
+    {
+      "Reference": "1BB005:Fallout4.esm",
+      "CombinedMesh": 515884965
+    },
+    {
+      "Reference": "1BB0AE:Fallout4.esm",
+      "CombinedMesh": 1018241601
+    },
+    {
+      "Reference": "1BAFFD:Fallout4.esm",
+      "CombinedMesh": 478332019
+    },
+    {
+      "Reference": "1BB093:Fallout4.esm",
+      "CombinedMesh": 455058345
+    },
+    {
+      "Reference": "1BB038:Fallout4.esm",
+      "CombinedMesh": 257262727
+    },
+    {
+      "Reference": "1F4A58:Fallout4.esm",
+      "CombinedMesh": 257262727
+    },
+    {
+      "Reference": "1BB016:Fallout4.esm",
+      "CombinedMesh": 478332019
+    },
+    {
+      "Reference": "1BB07D:Fallout4.esm",
+      "CombinedMesh": 47425223
+    },
+    {
+      "Reference": "1BAFEE:Fallout4.esm",
+      "CombinedMesh": 551371555
+    },
+    {
+      "Reference": "20CFB2:Fallout4.esm",
+      "CombinedMesh": 125027019
+    },
+    {
+      "Reference": "1BB0D6:Fallout4.esm",
+      "CombinedMesh": 89047325
+    },
+    {
+      "Reference": "1BB021:Fallout4.esm",
+      "CombinedMesh": 125027019
+    },
+    {
+      "Reference": "2263C2:Fallout4.esm",
+      "CombinedMesh": 322561509
+    },
+    {
+      "Reference": "1BB08A:Fallout4.esm",
+      "CombinedMesh": 2194908871
+    },
+    {
+      "Reference": "1BAFB2:Fallout4.esm",
+      "CombinedMesh": 455058345
+    },
+    {
+      "Reference": "1BB0E1:Fallout4.esm",
+      "CombinedMesh": 515884965
+    },
+    {
+      "Reference": "1BB0A4:Fallout4.esm",
+      "CombinedMesh": 2163123473
+    },
+    {
+      "Reference": "1BAFF7:Fallout4.esm",
+      "CombinedMesh": 125027019
+    },
+    {
+      "Reference": "1BB0CF:Fallout4.esm",
+      "CombinedMesh": 125027019
+    },
+    {
+      "Reference": "20CFAB:Fallout4.esm",
+      "CombinedMesh": 2272510667
+    },
+    {
+      "Reference": "1BB00F:Fallout4.esm",
+      "CombinedMesh": 224954193
+    },
+    {
+      "Reference": "1BB024:Fallout4.esm",
+      "CombinedMesh": 478332019
+    },
+    {
+      "Reference": "2263C7:Fallout4.esm",
+      "CombinedMesh": 322561509
+    },
+    {
+      "Reference": "1BB08F:Fallout4.esm",
+      "CombinedMesh": 15639825
+    },
+    {
+      "Reference": "20CFAE:Fallout4.esm",
+      "CombinedMesh": 478332019
+    },
+    {
+      "Reference": "1BB0A1:Fallout4.esm",
+      "CombinedMesh": 2194908871
+    },
+    {
+      "Reference": "1BB061:Fallout4.esm",
+      "CombinedMesh": 2698855203
+    },
+    {
+      "Reference": "1BB00A:Fallout4.esm",
+      "CombinedMesh": 89047325
+    },
+    {
+      "Reference": "1BB096:Fallout4.esm",
+      "CombinedMesh": 455058345
+    },
+    {
+      "Reference": "1BAF9E:Fallout4.esm",
+      "CombinedMesh": 15639825
+    },
+    {
+      "Reference": "1BAF9D:Fallout4.esm",
+      "CombinedMesh": 322561509
+    },
+    {
+      "Reference": "1BB03D:Fallout4.esm",
+      "CombinedMesh": 47425223
+    },
+    {
+      "Reference": "1F4A5D:Fallout4.esm",
+      "CombinedMesh": 322561509
+    },
+    {
+      "Reference": "1BAF9A:Fallout4.esm",
+      "CombinedMesh": 421699711
+    },
+    {
+      "Reference": "1BAF9B:Fallout4.esm",
+      "CombinedMesh": 47425223
+    },
+    {
+      "Reference": "1BAF9C:Fallout4.esm",
+      "CombinedMesh": 47425223
+    },
+    {
+      "Reference": "1BB013:Fallout4.esm",
+      "CombinedMesh": 478332019
+    },
+    {
+      "Reference": "20CFB7:Fallout4.esm",
+      "CombinedMesh": 2163123473
+    },
+    {
+      "Reference": "1BB0D3:Fallout4.esm",
+      "CombinedMesh": 257262727
+    },
+    {
+      "Reference": "1BAF99:Fallout4.esm",
+      "CombinedMesh": 421699711
+    },
+    {
+      "Reference": "0A76A0:Fallout4.esm",
+      "CombinedMesh": 703803352
+    }
+  ],
+  "Timestamp": 11824,
+  "UnknownGroupData": 32759,
+  "PersistentTimestamp": 11824,
+  "PersistentUnknownGroupData": 438,
+  "Persistent": [
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000FAB:RandomValuablesRedux.esp",
+      "MajorRecordFlagsRaw": 1073742848,
+      "VersionControl": 9402,
+      "Fallout4MajorRecordFlags": [
+        "0x400",
+        "0x40000000"
+      ],
+      "Base": "0000C0:RandomValuablesRedux.esp",
+      "RagdollData": [
+        {
+          "Unused": "0xC5A75B",
+          "Position": "0.008300781, 0.15209961, 1.6704102",
+          "Rotation": "-0, -0, 5.9596665E-08"
+        }
+      ],
+      "Position": "2289.3591, 3020.3894, 816.66705",
+      "Rotation": "0, -0, 1.2831876"
+    }
+  ],
+  "MajorFlags": [
+    "0x40000"
+  ]
+}

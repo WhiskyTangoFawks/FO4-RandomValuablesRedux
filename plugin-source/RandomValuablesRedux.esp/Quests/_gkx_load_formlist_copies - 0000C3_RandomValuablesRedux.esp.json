@@ -1,0 +1,91 @@
+{
+  "FormKey": "0000C3:RandomValuablesRedux.esp",
+  "VersionControl": 11421,
+  "EditorID": "_gkx_load_formlist_copies",
+  "VirtualMachineAdapter": {
+    "Script": {
+      "Name": "Fragments:Quests:QF__gkx_load_formlist_copies_0301EEFC",
+      "Properties": [
+        {
+          "MutagenObjectType": "ScriptObjectListProperty",
+          "Name": "listPairs",
+          "Objects": [
+            {
+              "Name": "",
+              "Object": "0000C7:RandomValuablesRedux.esp"
+            },
+            {
+              "Name": "",
+              "Object": "0000C8:RandomValuablesRedux.esp"
+            },
+            {
+              "Name": "",
+              "Object": "00001C:RandomValuablesRedux.esp"
+            },
+            {
+              "Name": "",
+              "Object": "0000C2:RandomValuablesRedux.esp"
+            },
+            {
+              "Name": "",
+              "Object": "00001E:RandomValuablesRedux.esp"
+            },
+            {
+              "Name": "",
+              "Object": "0000C5:RandomValuablesRedux.esp"
+            },
+            {
+              "Name": "",
+              "Object": "00001D:RandomValuablesRedux.esp"
+            },
+            {
+              "Name": "",
+              "Object": "0000C4:RandomValuablesRedux.esp"
+            },
+            {
+              "Name": "",
+              "Object": "00001F:RandomValuablesRedux.esp"
+            },
+            {
+              "Name": "",
+              "Object": "0000C6:RandomValuablesRedux.esp"
+            }
+          ]
+        }
+      ]
+    },
+    "Fragments": [
+      {
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF__gkx_load_formlist_copies_0301EEFC",
+        "FragmentName": "Fragment_Stage_0000_Item_00"
+      }
+    ]
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "_gkx_load_formlist_copies"
+  },
+  "Data": {
+    "Flags": [
+      "StartGameEnabled",
+      "StartsEnabled",
+      "RunOnce"
+    ],
+    "Priority": 80
+  },
+  "UnusedConditions": [],
+  "Stages": [
+    {
+      "Flags": [
+        "RunOnStart"
+      ],
+      "LogEntries": [
+        {
+          "Flags": []
+        }
+      ]
+    }
+  ],
+  "Aliases": []
+}
