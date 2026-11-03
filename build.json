@@ -1,4 +1,4 @@
 {"version":1,"steps":[
-{"copy":["RandomValuables_SWAP.ini","SCRIPTS"]},
+{"copy":["RandomValuables_SWAP.ini","SCRIPTS","BeantownMags_SWAP.ini"]},
 {"compile":["RandomValuablesRedux.esp","ReducedValueCollectibles.esp"]}
 ]}
