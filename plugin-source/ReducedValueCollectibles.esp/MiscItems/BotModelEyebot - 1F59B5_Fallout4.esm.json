@@ -1,0 +1,22 @@
+{
+  "FormKey": "1F59B5:Fallout4.esm",
+  "EditorID": "BotModelEyebot",
+  "ObjectBounds": {
+    "First": "-4, -5, 0",
+    "Second": "4, 4, 16"
+  },
+  "PreviewTransform": "248C81:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Eyebot Model"
+  },
+  "Model": {
+    "File": "SetDressing\\LunchBoxKids\\BotModelEyebot.nif",
+    "Data": "0x04000000030000000000000001000000010000001F8F1D5464647300570ACA6EC6E31B3764647300570ACA6ED80ACED764647300570ACA6EA224B8D46267736D3B8568CD"
+  },
+  "Keywords": [
+    "135E6C:Fallout4.esm"
+  ],
+  "Value": 25,
+  "Weight": 0.5
+}

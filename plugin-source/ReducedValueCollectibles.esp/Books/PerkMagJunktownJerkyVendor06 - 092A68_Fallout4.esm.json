@@ -1,0 +1,55 @@
+{
+  "FormKey": "092A68:Fallout4.esm",
+  "EditorID": "PerkMagJunktownJerkyVendor06",
+  "VirtualMachineAdapter": {
+    "Scripts": [
+      {
+        "Name": "CA_SkillMagazineScript",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "CA_Event_ReadSkillBook",
+            "Object": "0A1B47:Fallout4.esm"
+          }
+        ]
+      }
+    ]
+  },
+  "ObjectBounds": {
+    "First": "-9, -7, 0",
+    "Second": "10, 8, 0"
+  },
+  "PreviewTransform": "1E2EAD:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Tales of a Junktown Jerky Vendor"
+  },
+  "Model": {
+    "File": "Props\\GrognakComic\\Comic_GrognakFeb.nif",
+    "Data": "0x0400000007000000000000000300000004000000DEF3FC7364647300D59E2CA6079FFA1064647300D59E2CA6458140CC6464730073DF0F839CED46AF6464730073DF0F83CEB363FA6464730073DF0F831BEEAF9D646473005C85AAAD86EE97A0646473005AAEECEA0B9738886267736DE7A15749D0502A9E6267736D8EB96128056C301F6267736DD550C98ADA2B89DE6267736D9BEA1C95",
+    "MaterialSwap": "1C2E0C:Fallout4.esm"
+  },
+  "BookText": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Keywords": [
+    "1B3FAC:Fallout4.esm",
+    "1D4A70:Fallout4.esm"
+  ],
+  "FeaturedItemMessage": "1E3CE9:Fallout4.esm",
+  "Value": 10,
+  "Weight": 0.1,
+  "Flags": [
+    "0x10"
+  ],
+  "Teaches": {
+    "MutagenObjectType": "BookPerk",
+    "Perk": "0913C1:Fallout4.esm"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "InventoryArt": "1D1C84:Fallout4.esm"
+}

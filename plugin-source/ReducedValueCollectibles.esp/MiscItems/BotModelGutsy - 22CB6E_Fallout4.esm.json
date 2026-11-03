@@ -1,0 +1,22 @@
+{
+  "FormKey": "22CB6E:Fallout4.esm",
+  "EditorID": "BotModelGutsy",
+  "ObjectBounds": {
+    "First": "-7, -4, 0",
+    "Second": "7, 9, 15"
+  },
+  "PreviewTransform": "248C81:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Mr. Gutsy Model"
+  },
+  "Model": {
+    "File": "SetDressing\\LunchBoxKids\\BotModelGutsy.nif",
+    "Data": "0x04000000030000000000000001000000010000005727A3CA64647300570ACA6E8E4BA5A964647300570ACA6E90A2704964647300570ACA6EC9F3EB896267736D3B8568CD"
+  },
+  "Keywords": [
+    "135E6C:Fallout4.esm"
+  ],
+  "Value": 25,
+  "Weight": 0.5
+}

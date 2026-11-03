@@ -1,4 +1,4 @@
 {"version":1,"steps":[
 {"copy":["RandomValuables_SWAP.ini","SCRIPTS"]},
-{"compile":["RandomValuablesRedux.esp"]}
+{"compile":["RandomValuablesRedux.esp","ReducedValueCollectibles.esp"]}
 ]}

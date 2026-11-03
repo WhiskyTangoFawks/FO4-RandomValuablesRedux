@@ -1,0 +1,22 @@
+{
+  "FormKey": "22CB6B:Fallout4.esm",
+  "EditorID": "BotModelHandy",
+  "ObjectBounds": {
+    "First": "-7, -4, 0",
+    "Second": "7, 9, 15"
+  },
+  "PreviewTransform": "248C81:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Mr. Handy Model"
+  },
+  "Model": {
+    "File": "SetDressing\\LunchBoxKids\\BotModelHandy.nif",
+    "Data": "0x040000000300000000000000010000000100000036F7324364647300570ACA6EEF9B342064647300570ACA6EF172E1C064647300570ACA6EE006F2C06267736D3B8568CD"
+  },
+  "Keywords": [
+    "135E6C:Fallout4.esm"
+  ],
+  "Value": 25,
+  "Weight": 0.5
+}

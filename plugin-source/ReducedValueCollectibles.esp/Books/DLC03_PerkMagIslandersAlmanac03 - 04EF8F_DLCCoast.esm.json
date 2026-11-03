@@ -1,0 +1,125 @@
+{
+  "FormKey": "04EF8F:DLCCoast.esm",
+  "EditorID": "DLC03_PerkMagIslandersAlmanac03",
+  "VirtualMachineAdapter": {
+    "Scripts": [
+      {
+        "Name": "CA_SkillMagazineScript",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "CA_Event_ReadSkillBook",
+            "Object": "0A1B47:Fallout4.esm"
+          }
+        ]
+      },
+      {
+        "Name": "DLC03:IslandersAlmanac03SCRIPT",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "pDLC03BrookesHeadLighthouseMapMarker",
+            "Object": "00ECE5:DLCCoast.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "pOldPondHouseMapMarkerRef",
+            "Object": "04FFA8:DLCCoast.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "pMSAzaleaMapMarkerRef",
+            "Object": "0347D1:DLCCoast.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "pSouthWestHarborMapMarkerRef",
+            "Object": "0399CA:DLCCoast.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "pCliffsEdgeHotelMapMarker",
+            "Object": "016E37:DLCCoast.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "pRayburnPointMapMarkerRef",
+            "Object": "04D6B8:DLCCoast.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "pOceanariumMapMarkerRef",
+            "Object": "04FFA6:DLCCoast.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "pDLC03EchoLakeLumberMapMarker",
+            "Object": "01FC9A:DLCCoast.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "pDLC03POI04MapMarkerRef",
+            "Object": "04FE1B:DLCCoast.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "pEdenMeadowsCinemasMapMarkerRef",
+            "Object": "0049FB:DLCCoast.esm"
+          }
+        ]
+      },
+      {
+        "Name": "DLC03:DLC03AlamanacTrackerScript",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "pDLC03AlamanacGlobal",
+            "Object": "057153:DLCCoast.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "pDLC03_Achievements",
+            "Object": "057152:DLCCoast.esm"
+          }
+        ]
+      }
+    ]
+  },
+  "ObjectBounds": {
+    "First": "-10, -7, 0",
+    "Second": "11, 8, 0"
+  },
+  "PreviewTransform": "1E2EAD:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Islander's Almanac"
+  },
+  "Model": {
+    "File": "Props\\GrognakComic\\Comic_GrognakApr.nif",
+    "Data": "0x0400000007000000000000000300000004000000DEF3FC7364647300D59E2CA6079FFA1064647300D59E2CA6458140CC6464730073DF0F839CED46AF6464730073DF0F83CEB363FA6464730073DF0F83C8815D66646473000052169482837FEC646473005AAEECEA0B9738886267736DE7A15749E0A3AC646267736DC9B77290056C301F6267736DD550C98A0EC7C51D6267736D9BEA1C95",
+    "MaterialSwap": "04EF90:DLCCoast.esm"
+  },
+  "BookText": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Keywords": [
+    "1B3FAC:Fallout4.esm",
+    "1D4A70:Fallout4.esm"
+  ],
+  "FeaturedItemMessage": "050B39:DLCCoast.esm",
+  "Value": 10,
+  "Weight": 0.1,
+  "Flags": [
+    "0x10"
+  ],
+  "Teaches": {
+    "MutagenObjectType": "BookPerk",
+    "Perk": "050B34:DLCCoast.esm"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "InventoryArt": "04EF82:DLCCoast.esm"
+}
