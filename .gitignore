@@ -1,0 +1,7 @@
+*
+!/.gitignore
+!/.gitattributes
+!/build.json
+!/plugin-source/
+!/plugin-source/**
+!/Random\ Valuables\ Redux\ -\ Reduced\ Valuables.manifest.json

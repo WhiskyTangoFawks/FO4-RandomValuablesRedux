@@ -1,0 +1,55 @@
+{
+  "FormKey": "092A88:Fallout4.esm",
+  "EditorID": "PerkMagGunsAndBullets03",
+  "VirtualMachineAdapter": {
+    "Scripts": [
+      {
+        "Name": "CA_SkillMagazineScript",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "CA_Event_ReadSkillBook",
+            "Object": "0A1B47:Fallout4.esm"
+          }
+        ]
+      }
+    ]
+  },
+  "ObjectBounds": {
+    "First": "-9, -7, 0",
+    "Second": "9, 8, 0"
+  },
+  "PreviewTransform": "1E2EAD:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Guns and Bullets"
+  },
+  "Model": {
+    "File": "Props\\GrognakComic\\Comic_GrognakJan.nif",
+    "Data": "0x0400000005000000000000000300000004000000DEF3FC7364647300D59E2CA6079FFA1064647300D59E2CA6065D62CC646473005AAEECEA007E44E56464730079FE5A18EF4CFA7F646473005AAEECEAC83795416267736D9BEA1C95113E61A46267736D2BF456B6056C301F6267736DD550C98A50B949FE6267736D9BEA1C95",
+    "MaterialSwap": "1C2DF1:Fallout4.esm"
+  },
+  "BookText": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Keywords": [
+    "1B3FAC:Fallout4.esm",
+    "1D4A70:Fallout4.esm"
+  ],
+  "FeaturedItemMessage": "1E3CE8:Fallout4.esm",
+  "Value": 10,
+  "Weight": 0.1,
+  "Flags": [
+    "0x10"
+  ],
+  "Teaches": {
+    "MutagenObjectType": "BookPerk",
+    "Perk": "092A82:Fallout4.esm"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "InventoryArt": "1D1C55:Fallout4.esm"
+}

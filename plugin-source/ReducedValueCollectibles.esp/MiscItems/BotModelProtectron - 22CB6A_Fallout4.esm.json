@@ -1,0 +1,22 @@
+{
+  "FormKey": "22CB6A:Fallout4.esm",
+  "EditorID": "BotModelProtectron",
+  "ObjectBounds": {
+    "First": "-5, -2, 0",
+    "Second": "4, 3, 16"
+  },
+  "PreviewTransform": "248C81:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Protectron Model"
+  },
+  "Model": {
+    "File": "SetDressing\\LunchBoxKids\\BotModelProtectron.nif",
+    "Data": "0x0400000003000000000000000100000001000000B0568AB864647300570ACA6E693A8CDB64647300570ACA6E77D3593B64647300570ACA6EB4B4842B6267736D3B8568CD"
+  },
+  "Keywords": [
+    "135E6C:Fallout4.esm"
+  ],
+  "Value": 25,
+  "Weight": 0.5
+}

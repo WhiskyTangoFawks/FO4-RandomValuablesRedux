@@ -1,0 +1,55 @@
+{
+  "FormKey": "184DC6:Fallout4.esm",
+  "EditorID": "PerkMagLiveAndLove03",
+  "VirtualMachineAdapter": {
+    "Scripts": [
+      {
+        "Name": "CA_SkillMagazineScript",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "CA_Event_ReadSkillBook",
+            "Object": "0A1B47:Fallout4.esm"
+          }
+        ]
+      }
+    ]
+  },
+  "ObjectBounds": {
+    "First": "-9, -7, 0",
+    "Second": "9, 8, 0"
+  },
+  "PreviewTransform": "1E2EAD:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Live & Love"
+  },
+  "Model": {
+    "File": "Props\\GrognakComic\\Comic_GrognakJan.nif",
+    "Data": "0x0400000007000000000000000300000004000000458140CC6464730073DF0F839CED46AF6464730073DF0F83DEF3FC7364647300D59E2CA6079FFA1064647300D59E2CA629480401646473005AAEECEA455CCCBE6464730029DF15DDCEB363FA6464730073DF0F83F3E6C0596267736D9BEA1C95056C301F6267736DD550C98A24A2FD9B6267736D3C5BD0640B9738886267736DE7A15749",
+    "MaterialSwap": "1C2E21:Fallout4.esm"
+  },
+  "BookText": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Keywords": [
+    "1B3FAC:Fallout4.esm",
+    "1D4A70:Fallout4.esm"
+  ],
+  "FeaturedItemMessage": "1E3CF4:Fallout4.esm",
+  "Value": 10,
+  "Weight": 0.1,
+  "Flags": [
+    "0x10"
+  ],
+  "Teaches": {
+    "MutagenObjectType": "BookPerk",
+    "Perk": "1696AA:Fallout4.esm"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "InventoryArt": "1D1CA4:Fallout4.esm"
+}
