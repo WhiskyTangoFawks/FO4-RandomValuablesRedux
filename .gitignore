@@ -5,9 +5,7 @@
 !/plugin-source/
 !/plugin-source/**
 !/Random\ Valuables\ Redux.manifest.json
-/RandomValuables_SWAP.ini
-/SCRIPTS/Fragments/Quests/QF__gkx_load_formlist_copies_0301EEFC.pex
-/SCRIPTS/_gkx_magreplace.pex
-/SCRIPTS/source/User/Fragments/Quests/QF__gkx_load_formlist_copies_0301EEFC.psc
-/SCRIPTS/source/User/_gkx_magreplace.psc
-/BeantownMags_SWAP.ini
+!/RandomValuables_SWAP.ini
+!/SCRIPTS/
+!/SCRIPTS/**
+!/BeantownMags_SWAP.ini
