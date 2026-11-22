@@ -18,13 +18,13 @@
         "Properties": [
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "DLC04ScavMagazineGlobal",
-            "Object": "04FC42:DLCNukaWorld.esm"
+            "Name": "DLC04Achievements",
+            "Object": "04FC41:DLCNukaWorld.esm"
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "DLC04Achievements",
-            "Object": "04FC41:DLCNukaWorld.esm"
+            "Name": "DLC04ScavMagazineGlobal",
+            "Object": "04FC42:DLCNukaWorld.esm"
           }
         ]
       }

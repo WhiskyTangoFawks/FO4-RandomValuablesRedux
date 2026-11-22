@@ -1,0 +1,73 @@
+{
+  "FormKey": "054BD5:Fallout4.esm",
+  "VersionControl": 9339,
+  "EditorID": "Goodneighbor",
+  "Version2": 6,
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Goodneighbor"
+  },
+  "Location": "022610:Fallout4.esm",
+  "Parent": {
+    "Worldspace": "00003C:Fallout4.esm",
+    "Flags": [
+      "UseLandData",
+      "UseLodData",
+      "UseMapData",
+      "UseWaterData",
+      "UseClimateData"
+    ]
+  },
+  "WorldMapOffsetScale": 1.0,
+  "DistantLodMultiplier": 1.0,
+  "Flags": [
+    "SmallWorld"
+  ],
+  "ObjectBoundsMin": "-1, -7",
+  "ObjectBoundsMax": "11, 2",
+  "Music": "08B1D0:Fallout4.esm",
+  "WaterEnvironmentMap": "data\\Textures\\Shared\\Cubemaps\\mipblur_DefaultOutside1.dds",
+  "TopCell": {
+    "FormKey": "054BF8:Fallout4.esm",
+    "IsCompressed": true,
+    "MajorRecordFlagsRaw": 263168,
+    "VersionControl": 7558,
+    "Fallout4MajorRecordFlags": [
+      "0x400",
+      "Compressed"
+    ],
+    "Flags": [
+      "HasWater"
+    ],
+    "Grid": {
+      "Flags": "-914278400"
+    },
+    "WaterHeight": 3.4028235E+38,
+    "Persistent": [
+      {
+        "MutagenObjectType": "PlacedObject",
+        "FormKey": "00003D:RandomValuablesRedux.esp",
+        "MajorRecordFlagsRaw": 1073742848,
+        "VersionControl": 9402,
+        "Fallout4MajorRecordFlags": [
+          "0x400",
+          "0x40000000"
+        ],
+        "Base": "0000C0:RandomValuablesRedux.esp",
+        "RagdollData": [
+          {
+            "Unused": "0xBDC0CB",
+            "Position": "0.0087890625, 0.15234375, 1.6702881",
+            "Rotation": "0, 0, 3.7247906E-07"
+          }
+        ],
+        "Position": "22328.367, -12456.163, 764.2883",
+        "Rotation": "0, 0, 4.8000007"
+      }
+    ],
+    "MajorFlags": [
+      "Persistent",
+      "0x40000"
+    ]
+  }
+}

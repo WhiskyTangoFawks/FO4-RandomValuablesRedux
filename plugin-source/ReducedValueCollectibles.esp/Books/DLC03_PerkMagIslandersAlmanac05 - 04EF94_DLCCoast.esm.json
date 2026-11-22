@@ -14,16 +14,6 @@
         ]
       },
       {
-        "Name": "DLC03:IslandersAlmanac05SCRIPT",
-        "Properties": [
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "sludgeGlobal",
-            "Object": "050B3C:DLCCoast.esm"
-          }
-        ]
-      },
-      {
         "Name": "DLC03:DLC03AlamanacTrackerScript",
         "Properties": [
           {
@@ -35,6 +25,16 @@
             "MutagenObjectType": "ScriptObjectProperty",
             "Name": "pDLC03_Achievements",
             "Object": "057152:DLCCoast.esm"
+          }
+        ]
+      },
+      {
+        "Name": "DLC03:IslandersAlmanac05SCRIPT",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "sludgeGlobal",
+            "Object": "050B3C:DLCCoast.esm"
           }
         ]
       }

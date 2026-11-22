@@ -14,28 +14,23 @@
         ]
       },
       {
-        "Name": "DLC03:IslandersAlmanac03SCRIPT",
+        "Name": "DLC03:DLC03AlamanacTrackerScript",
         "Properties": [
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "pDLC03BrookesHeadLighthouseMapMarker",
-            "Object": "00ECE5:DLCCoast.esm"
+            "Name": "pDLC03AlamanacGlobal",
+            "Object": "057153:DLCCoast.esm"
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "pOldPondHouseMapMarkerRef",
-            "Object": "04FFA8:DLCCoast.esm"
-          },
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "pMSAzaleaMapMarkerRef",
-            "Object": "0347D1:DLCCoast.esm"
-          },
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "pSouthWestHarborMapMarkerRef",
-            "Object": "0399CA:DLCCoast.esm"
-          },
+            "Name": "pDLC03_Achievements",
+            "Object": "057152:DLCCoast.esm"
+          }
+        ]
+      },
+      {
+        "Name": "DLC03:IslandersAlmanac03SCRIPT",
+        "Properties": [
           {
             "MutagenObjectType": "ScriptObjectProperty",
             "Name": "pCliffsEdgeHotelMapMarker",
@@ -43,13 +38,8 @@
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "pRayburnPointMapMarkerRef",
-            "Object": "04D6B8:DLCCoast.esm"
-          },
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "pOceanariumMapMarkerRef",
-            "Object": "04FFA6:DLCCoast.esm"
+            "Name": "pDLC03BrookesHeadLighthouseMapMarker",
+            "Object": "00ECE5:DLCCoast.esm"
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
@@ -65,21 +55,31 @@
             "MutagenObjectType": "ScriptObjectProperty",
             "Name": "pEdenMeadowsCinemasMapMarkerRef",
             "Object": "0049FB:DLCCoast.esm"
-          }
-        ]
-      },
-      {
-        "Name": "DLC03:DLC03AlamanacTrackerScript",
-        "Properties": [
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "pDLC03AlamanacGlobal",
-            "Object": "057153:DLCCoast.esm"
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "pDLC03_Achievements",
-            "Object": "057152:DLCCoast.esm"
+            "Name": "pMSAzaleaMapMarkerRef",
+            "Object": "0347D1:DLCCoast.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "pOceanariumMapMarkerRef",
+            "Object": "04FFA6:DLCCoast.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "pOldPondHouseMapMarkerRef",
+            "Object": "04FFA8:DLCCoast.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "pRayburnPointMapMarkerRef",
+            "Object": "04D6B8:DLCCoast.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "pSouthWestHarborMapMarkerRef",
+            "Object": "0399CA:DLCCoast.esm"
           }
         ]
       }

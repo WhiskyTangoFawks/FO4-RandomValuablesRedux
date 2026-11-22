@@ -8,6 +8,15 @@
         "Name": "_gkx_magreplace",
         "Properties": [
           {
+            "MutagenObjectType": "ScriptBoolProperty",
+            "Name": "Done"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "Mags",
+            "Object": "0000C2:RandomValuablesRedux.esp"
+          },
+          {
             "MutagenObjectType": "ScriptObjectProperty",
             "Name": "magsAlt",
             "Object": "0000C9:RandomValuablesRedux.esp"
@@ -16,15 +25,6 @@
             "MutagenObjectType": "ScriptObjectProperty",
             "Name": "numEmpty",
             "Object": "000801:RandomValuablesRedux.esp"
-          },
-          {
-            "MutagenObjectType": "ScriptBoolProperty",
-            "Name": "Done"
-          },
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "Mags",
-            "Object": "0000C2:RandomValuablesRedux.esp"
           }
         ]
       }
